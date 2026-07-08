@@ -1,0 +1,141 @@
+{
+    "1.name": "jfmzq28dr_silverfox_v2",
+    "2.type": "rtl",
+    "3.version": {
+        "create_by": "",
+        "support_svn": "997",
+        "update_by": "Vulture 3834",
+        "version": "1.00"
+    },
+    "4.configuration": {
+        "description": "",
+        "device": "JFMZQ28DR",
+        "family": "FM9Z",
+        "package": "FSVG1517",
+        "speed": "-2-I",
+        "stage": "LoadDesign"
+    },
+    "5.sources": {
+        "dir": "sources",
+        "list": [
+            {
+                "fileset": "sources_1",
+                "library": "fms_defaultlib",
+                "path": "bd/silverfox_v2/hdl/silverfox_v2.v",
+                "property": {
+                    "file_type": "Verilog",
+                    "is_enabled": "1",
+                    "is_generated": "0",
+                    "parent_composite_file": "bd/silverfox_v2/silverfox_v2.bd",
+                    "used_in": "implementation simulation synthesis",
+                    "used_in_implementation": "1",
+                    "used_in_simulation": "1",
+                    "used_in_synthesis": "1"
+                },
+                "type": "Verilog"
+            },
+            {
+                "fileset": "sources_1",
+                "library": "fms_defaultlib",
+                "path": "bd/silverfox_v2/hdl/silverfox_v2_wrapper.v",
+                "property": {
+                    "file_type": "Verilog",
+                    "is_enabled": "1",
+                    "is_generated": "0",
+                    "used_in": "implementation simulation synthesis",
+                    "used_in_implementation": "1",
+                    "used_in_simulation": "1",
+                    "used_in_synthesis": "1"
+                },
+                "type": "Verilog"
+            },
+            {
+                "fileset": "silverfox_v2_processing_system9_0_0",
+                "library": "fms_defaultlib",
+                "path": "bd/silverfox_v2/ip/silverfox_v2_processing_system9_0_0/silverfox_v2_processing_system9_0_0.fmi",
+                "property": {
+                    "file_type": "IP",
+                    "is_enabled": "1",
+                    "is_generated": "1",
+                    "parent_composite_file": "bd/silverfox_v2/silverfox_v2.bd",
+                    "used_in": "implementation simulation synthesis",
+                    "used_in_implementation": "1",
+                    "used_in_simulation": "1",
+                    "used_in_synthesis": "1"
+                },
+                "type": "IP"
+            },
+            {
+                "fileset": "sources_1",
+                "library": "fms_defaultlib",
+                "path": "bd/silverfox_v2/silverfox_v2.bd",
+                "property": {
+                    "exclde_debug_logic": "0",
+                    "file_type": "Block Designs",
+                    "is_enabled": "1",
+                    "is_generated": "0",
+                    "processor_cells": "",
+                    "supports_modref": "1",
+                    "synth_checkpoint_mode": "None",
+                    "used_in": "implementation simulation synthesis",
+                    "used_in_implementation": "1",
+                    "used_in_simulation": "1",
+                    "used_in_synthesis": "1"
+                },
+                "type": "BD"
+            }
+        ],
+        "name": "sources",
+        "top_file": "bd/silverfox_v2/hdl/silverfox_v2_wrapper.v",
+        "top_inst_path": "silverfox_v2_wrapper",
+        "top_module": "silverfox_v2_wrapper",
+        "type": "DesignSrcs"
+    },
+    "6.constrs": {
+        "active": "",
+        "dir": "constraints",
+        "list": [
+            {
+                "fileset": "constrs_1",
+                "library": "fms_defaultlib",
+                "path": "bd/silverfox_v2/ip/silverfox_v2_processing_system9_0_0/dummy.fdc",
+                "property": {
+                    "file_type": "FDC",
+                    "is_enabled": "0",
+                    "is_generated": "1",
+                    "parent_composite_file": "bd/silverfox_v2/ip/silverfox_v2_processing_system9_0_0/silverfox_v2_processing_system9_0_0.fmi",
+                    "processing_order": "EARLY",
+                    "scoped_to_cells": "",
+                    "scoped_to_ref": "silverfox_v2_processing_system9_0_0",
+                    "used_in": "implementation synthesis",
+                    "used_in_implementation": "1",
+                    "used_in_synthesis": "1"
+                },
+                "type": "FDC"
+            }
+        ],
+        "name": "constrs",
+        "type": "Constrs"
+    },
+    "7.1.simulation": {
+        "dir": "rundir/simulation",
+        "list": [
+        ],
+        "name": "simulate",
+        "top_module": "",
+        "type": "SimulationSrcs"
+    },
+    "7.bsp_repositories": {
+        "bsp_cover": false,
+        "list": [
+        ]
+    },
+    "8.filesets": {
+        "__active_constr": "constrs_1",
+        "__active_simulate": "sim_1",
+        "constrs_1": "Constrs",
+        "silverfox_v2_processing_system9_0_0": "BlockSrcs",
+        "sim_1": "SimulationSrcs",
+        "sources_1": "DesignSrcs"
+    }
+}

@@ -1,0 +1,9 @@
+.svn/
+
+Debug
+settings
+
+*.dep
+*.ewt
+*.log
+*.out

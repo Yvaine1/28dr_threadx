@@ -1,0 +1,39 @@
+{
+    "list": [
+        {
+            "library": "processing_system9_v1_0",
+            "path": "processing_system9_v1_0/hdl/verilog/processing_system9.v",
+            "properties": {
+                "USED_IN": "synthesis ",
+                "USED_IN_IMPLEMENTATION": "0",
+                "USED_IN_SIMULATION": "0",
+                "USED_IN_SYNTHESIS": "1"
+            },
+            "type": "verilog"
+        },
+        {
+            "library": "fms_defaultlib",
+            "path": "silverfox_v2_processing_system9_0_0_synth.v",
+            "properties": {
+                "USED_IN": "synthesis ",
+                "USED_IN_IMPLEMENTATION": "0",
+                "USED_IN_SIMULATION": "0",
+                "USED_IN_SYNTHESIS": "1"
+            },
+            "type": "verilog"
+        },
+        {
+            "library": "fms_defaultlib",
+            "path": "dummy.fdc",
+            "properties": {
+                "PROCESSING_ORDER": "EARLY",
+                "SCOPED_TO_CELLS": "",
+                "SCOPED_TO_REF": "silverfox_v2_processing_system9_0_0",
+                "USED_IN": "implementation synthesis ",
+                "USED_IN_IMPLEMENTATION": "1",
+                "USED_IN_SYNTHESIS": "1"
+            },
+            "type": "fdc"
+        }
+    ]
+}

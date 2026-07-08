@@ -1,0 +1,13 @@
+{
+    "insts": [
+        {
+            "column": "c0",
+            "name": "processing_system9_0",
+            "x": 2010,
+            "y": 3870
+        }
+    ],
+    "name": "silverfox_v2",
+    "pins": [
+    ]
+}
